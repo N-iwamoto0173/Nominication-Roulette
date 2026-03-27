@@ -87,7 +87,7 @@
     <TextView
         android:id="@+id/txtR"
         style="@style/headstyle"
-        android:layout_width="409dp"
+        android:layout_width="0dp"
         android:layout_height="106dp"
         android:fontFamily="@font/otsutome"
         android:text="\nニックネームを入力してね"
@@ -97,17 +97,6 @@
         app:layout_constraintHorizontal_bias="1.0"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
-
-    <Button
-        android:id="@+id/btnGameStart"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="START！"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/player6"
-        app:layout_constraintVertical_bias="0.32" />
 
     <TextView
         android:id="@+id/appName"
@@ -122,4 +111,47 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintVertical_bias="0.181" />
+
+    <Button
+        android:id="@+id/btnGameStart"
+        android:layout_width="108dp"
+        android:layout_height="68dp"
+        android:backgroundTint="#ff1493"
+        android:fontFamily="@font/crayon"
+        android:text="はじめる!"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/btnAnonymousStart"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/btnSimpleStart"
+        app:layout_constraintTop_toBottomOf="@+id/player6"
+        app:layout_constraintVertical_bias="0.397" />
+
+    <Button
+        android:id="@+id/btnAnonymousStart"
+        android:layout_width="138dp"
+        android:layout_height="61dp"
+        android:fontFamily="@font/crayon"
+        android:text="お題だけ表示"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/btnGameStart"
+        app:layout_constraintTop_toBottomOf="@+id/player6"
+        app:layout_constraintVertical_bias="0.397" />
+
+    <Button
+        android:id="@+id/btnSimpleStart"
+        android:layout_width="197dp"
+        android:layout_height="69dp"
+        android:fontFamily="@font/crayon"
+        android:text="入力しないではじめる"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/btnGameStart"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/player6"
+        app:layout_constraintVertical_bias="0.397" />
 </androidx.constraintlayout.widget.ConstraintLayout>

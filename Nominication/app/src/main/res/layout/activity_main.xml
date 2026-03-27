@@ -77,4 +77,34 @@
         app:layout_constraintVertical_bias="0.039"
         app:srcCompat="@drawable/pin_transparent" />
 
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="103dp"
+        android:layout_height="90dp"
+        android:backgroundTint="#ff69b4"
+        android:fontFamily="@font/crayon"
+        android:text="メンバー\n変更"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.993"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.023" />
+
+    <Button
+        android:id="@+id/btnRouletteChange"
+        android:layout_width="103dp"
+        android:layout_height="90dp"
+        android:backgroundTint="#ff69b4"
+        android:fontFamily="@font/crayon"
+        android:text="ルーレット\n変更"
+        android:textSize="14sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnBack"
+        app:layout_constraintVertical_bias="0.027" />
+
 </androidx.constraintlayout.widget.ConstraintLayout>
